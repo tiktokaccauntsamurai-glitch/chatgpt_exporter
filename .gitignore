@@ -1,0 +1,17 @@
+node_modules/
+dist/
+web-ext-artifacts/
+.ff-dev-profile/
+*.xpi
+ChatGPTExport/
+/exclude/
+.idea/
+.vscode/
+Thumbs.db
+.DS_Store
+
+.env
+.env.*
+*.pem
+*.key
+*.log
