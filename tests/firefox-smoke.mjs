@@ -16,7 +16,7 @@ await new Promise(r=>server.listen(0,'127.0.0.1',r));
 const port = server.address().port;
 await new Promise(r=>server.close(r));
 const uuid = '3b54705a-321f-46a5-98cd-5271bb70a275';
-const prefs = {'marionette.port':port,'extensions.webextensions.uuids':JSON.stringify({'chatgpt-exporter@local':uuid}),'browser.download.folderList':2,'browser.download.dir':folder,'browser.download.useDownloadDir':true,'browser.shell.checkDefaultBrowser':false};
+const prefs = {'marionette.port':port,'extensions.webextensions.uuids':JSON.stringify({'chatgpt-exporter@tiktokaccauntsamurai-glitch.github.io':uuid}),'browser.download.folderList':2,'browser.download.dir':folder,'browser.download.useDownloadDir':true,'browser.shell.checkDefaultBrowser':false};
 await fs.writeFile(path.join(profile,'user.js'),Object.entries(prefs).map(([k,v])=>'user_pref('+JSON.stringify(k)+','+JSON.stringify(v)+');').join('\n'));
 const exe = process.env.FIREFOX || (process.platform === 'win32' ? 'C:/Program Files/Mozilla Firefox/firefox.exe' : 'firefox');
 const ff = spawn(exe,['-headless','-no-remote','-profile',profile,'--marionette','about:blank'],{stdio:['ignore','ignore','pipe'],windowsHide:true});

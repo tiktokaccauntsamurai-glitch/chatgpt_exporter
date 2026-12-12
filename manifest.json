@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "ChatGPT Exporter",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Локальный экспорт чатов ChatGPT и сессий Codex в Markdown, PDF и ZIP.",
   "permissions": [
     "downloads",
@@ -36,7 +36,7 @@
   ],
   "browser_specific_settings": {
     "gecko": {
-      "id": "chatgpt-exporter@local",
+      "id": "chatgpt-exporter@tiktokaccauntsamurai-glitch.github.io",
       "strict_min_version": "140.0",
       "data_collection_permissions": {
         "required": [
